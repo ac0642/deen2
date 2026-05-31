@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Deen Anchors",
+    "slug": "deen-anchors",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "deen-anchors",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.wisdom971.deenanchors",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "backgroundColor": "#0A0A0A",
+      "package": "com.wisdom971.deenanchors"
+    },
+    "web": {},
+    "extra": {
+      "eas": {
+        "projectId": "eeb0a0f1-8628-427d-84ee-9b38de59b36c"
+      }
+    }
+  }
+}
